@@ -2,6 +2,14 @@
 
 A memory game with four colour pads and a growing sequence.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Four pads with their own tones, generated with the Web Audio API
